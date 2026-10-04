@@ -1,0 +1,79 @@
+#include<iostream>
+using namespace std;
+
+int id;
+string name;
+int qty;
+float price;
+
+void Input(){
+	cout<<"\n";
+	cout<<"<=============Input Data===========>\n";
+	cout<<"Enter ID   : ";cin>>id;
+	cout<<"Enter Nmae : ";cin>>name;
+	cout<<"Enter Quantity : ";cin>>qty;
+	cout<<"Enter Price : ";cin>>price;
+}
+
+double Total_Price(){
+	return qty * price;
+}
+
+int Discount(){
+
+	double total = Total_Price();
+	
+	if(total <= 10){
+		return 10;
+	}else if(total <= 20){
+		return 20;
+	}else if(total <= 30){
+		return 30;
+	}else if(total <= 40){
+		return 40;
+	}else{
+		return 50;
+	}
+	
+}
+
+double Payment(){
+	return Total_Price() - (Total_Price() * Discount())/100;
+}
+
+void Output(){
+	cout<<"Price : "<<price<<endl;
+	cout<<"Total Price : "<<Total_Price()<<endl;
+	cout<<"Payment  : "<<Payment()<<endl;
+	cout<<"Discount : "<<Discount()<<endl;
+}
+
+int main(){
+	
+	int op;
+	
+	do{
+		cout<<"\n";
+		cout<<"1. Input Product  \n";
+		cout<<"2. Output Product \n";
+		cout<<"\n";
+		cout<<"Please choose option : ";cin>>op;
+		
+		switch(op){
+			case 1:{
+				Input();
+				break;
+			}
+			case 2:{
+				Output();
+				break;
+			}
+			default :{
+				cout<<"Option not found\n";
+				break;
+			}
+		}		
+	}while(op != 0);
+	
+	return 0;
+}

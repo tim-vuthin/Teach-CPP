@@ -1,0 +1,2 @@
+1		Coca		COCA		Drink		30		0.5
+2		Mouse		ASUS		Mouse		20		15

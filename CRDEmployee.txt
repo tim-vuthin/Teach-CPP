@@ -1,0 +1,2 @@
+1	Dara	Male	IT	500
+2	Poy	Male	IT	900

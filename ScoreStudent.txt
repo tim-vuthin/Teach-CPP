@@ -1,0 +1,2 @@
+1	Mann Vannda	Male	500	A
+3	Tene	Male	500	A

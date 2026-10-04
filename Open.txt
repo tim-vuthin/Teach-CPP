@@ -1,0 +1,4 @@
+2	Ka	Male	IT	PP	200
+1	Jack	Male	IT	PP	800
+6	Dara    Male	IT	pp	500
+3	Jack	Male	DEV	PP	900
