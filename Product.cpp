@@ -22,6 +22,7 @@ void Create(int n){
         cout<<"Enter Stock    : ";cin>>stock[i];
     }
 }
+
 void GetAll(int n){
 
 }
@@ -69,7 +70,38 @@ int main(){
     int n;
     int op;
 
-    cout << "\033[33mLow Stock\033[0m\n";
+    // cout << "\033[33mLow Stock\033[0m\n";
+
+    do{
+        cout<<"\n";
+        cout<<"<==========================>\n";
+        cout<<"1. Create Products          \n";
+        cout<<"2. GetAll Products          \n";
+        cout<<"3. GetOne Product           \n";
+        cout<<"4. CheckStock Product       \n";
+        cout<<"5. Check Brand Stock        \n";
+        cout<<"6. Check Category Stock     \n";
+        cout<<"7. Update Product           \n";
+        cout<<"8. Delete Product           \n";
+        cout<<"9. Insert Product           \n";
+        cout<<"10. Sort Products           \n";
+        cout<<"11. Exit................... \n";
+        cout<<"<==========================>\n";
+        cout<<"Please choose option  : ";cin>>op;
+
+        switch(op){
+            case 1:{
+
+                break;
+            }
+            default:{
+                cout<<"\n";
+                cout<<"Optioon not found!\n";
+            }
+
+        }
+
+    }while(op!= 0);
 
 
     return 0;
