@@ -232,7 +232,40 @@ void Insert(int &n){
 }
 
 void Sort(int n){
+    cout<<"\n";
+    cout<<"<======================Sort Product======================>\n";
+    cout<<"\n";
 
+    for(int i=0; i<n-1; i++){
+        for(int j=0; j<n-i-1; j++){
+            if(id[j] > id[j+1]){
+                int temId = id[j];
+                    id[j] = id[j+1];
+                    id[j+1] = temId;
+                string temName = name[j];
+                    name[j] = name[j+1];
+                    name[j+1] = temName;
+
+                string tempBrand = brand[j];
+                      brand[j] = brand[j+1];
+                      brand[j+1] = tempBrand;
+                
+                string tempCategory = category[j];
+                       category[j] = category[j+1];
+                       category[j+1] = tempCategory;
+                
+                float tempPrice = price[j];
+                      price[j] = price[j+1];
+                      price[j+1] = tempPrice;
+
+                int tempstock = stock[j];
+                     stock[j] = stock[j+1];
+                     stock[j+1] = tempstock;
+            }
+        }
+    }
+    cout<<"\n";
+    cout<<"Sort Value by id successfullly\n";
 }
 
 int main(){
@@ -298,6 +331,11 @@ int main(){
             }
             case 9:{
                 Insert(n);
+                break;
+            }
+
+            case  10:{
+                Sort(n);
                 break;
             }
             case 11:{
